@@ -44,8 +44,8 @@ I take a problem from raw data to a working product: cleaning and feature engine
 [**ai-learning-log**](https://github.com/eslamhassan1322/ai-learning-log) — one entry a day across nine stages, from Python to deployment. Each entry cites the source, records what I understood in my own words, and ends with an exercise I solve myself.
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=eslamhassan1322&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eslamhassan1322&layout=compact&hide_border=true&langs_count=6" alt="Most used languages">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eslamhassan1322&theme=default" alt="GitHub profile summary">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eslamhassan1322&theme=default" alt="Repositories per language">
 </div>
 
 ## Contact
