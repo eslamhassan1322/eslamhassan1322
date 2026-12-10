@@ -1,18 +1,20 @@
 <h1 align="center">Eslam Hassan</h1>
 
 <p align="center">
-  <b>Computer Science student (AI) · data analysis and machine learning, end to end</b><br>
+  <b>AI Engineer — I build machine-learning systems end to end and ship them</b><br>
   Cairo, Egypt
 </p>
 
-I build models and ship them: clean the data, engineer the features, evaluate honestly, then put a working app on top. Final-year Computer Science student specialising in AI at the Arab Open University.
+I take a problem from raw data to a working product: cleaning and feature engineering, model choice with honest evaluation, then an app someone can actually use. Every project below is a repo you can open and run.
 
 ## What I work with
 
-- **Analysis and modelling:** Python, pandas, NumPy, scikit-learn (linear, polynomial and regularised regression, trees, gradient boosting), model diagnostics and statistics
-- **Data engineering:** SQL, ETL, exploratory data analysis, data modelling
-- **Business intelligence:** Power BI, Tableau
-- **Shipping it:** Streamlit, Docker, Git
+- **Modelling:** Python and scikit-learn — linear, polynomial and regularised regression (Ridge, Lasso, ElasticNet), Random Forest and Gradient Boosting, encoding with ColumnTransformer, cross-validation and honest train/test evaluation
+- **Data:** SQL, pandas, NumPy, feature engineering, exploratory analysis
+- **Shipping it:** Streamlit apps, Docker, pytest, joblib model persistence
+- **Dashboards:** Power BI, Tableau
+
+Building toward: deep learning, NLP, computer vision, LLMs and RAG, stage by stage in my learning log.
 
 ## Selected projects
 
@@ -22,10 +24,6 @@ I build models and ship them: clean the data, engineer the features, evaluate ho
 | **[coldchain-risk-ai](https://github.com/eslamhassan1322/coldchain-risk-ai)** | Spoilage-risk score (0–100) for seafood shipments from storage, transit and handling data | Engineered thermal and logistics indices took a linear model past the ensemble baselines; shipped as a Streamlit dashboard |
 | **[Who-survives-the-shock](https://github.com/eslamhassan1322/Who-survives-the-shock)** | Resilience index for 100 countries (2000–2023) from World Bank and FAO indicators, led a 6-person team on the DEPI programme | One dataset analysed five ways: Excel, SQL warehouse, Python/ML, Power BI, Tableau |
 | **[Superstore-analysis](https://github.com/eslamhassan1322/Superstore-analysis)** | Retail sales analysis with an interactive Power BI dashboard | Profit and discount analysis by region, category and shipping mode |
-
-## Currently
-
-Going back to the maths behind the models I use — writing linear regression and gradient descent by hand, then checking them against scikit-learn: [Machine-Learning-From-Scratch](https://github.com/eslamhassan1322/Machine-Learning-From-Scratch).
 
 ## Contact
 
