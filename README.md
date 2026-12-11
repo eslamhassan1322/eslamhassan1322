@@ -1,7 +1,7 @@
 <h1 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey, I'm <strong>Eslam Hassan</strong></h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050c1a,50:004e92,100:000000&height=220&section=header&text=AI%20Engineer%20%C2%B7%20ML%20Systems&fontSize=42&fontColor=ffffff&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050c1a,50:004e92,100:000000&height=220&section=header&text=AI%20Engineer%20%C2%B7%20ML%20Systems&fontSize=42&fontColor=ffffff" />
 </p>
 
 <p align="center">
@@ -31,14 +31,14 @@
 
 ### 🧠 Machine Learning & Modelling
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,opencv,jupyter" />
+  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,opencv" />
 </p>
 
 ### 📊 Data & Analysis
 <p align="left">
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
@@ -73,10 +73,10 @@
   </thead>
   <tbody>
     <tr>
-      <td><b>🛣️ <a href="https://github.com/eslamhassan1322/road-inspection-platform">Road Inspection Platform</a></b></td>
+      <td><b>🛣️ Road Inspection Platform</b></td>
       <td>Computer Vision / Detection</td>
       <td><code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>Streamlit</code></td>
-      <td><img src="https://img.shields.io/badge/-Active-success?style=flat-square"/></td>
+      <td><img src="https://img.shields.io/badge/-Active-success?style=flat-square"/> <img src="https://img.shields.io/badge/-Private-grey?style=flat-square"/></td>
     </tr>
     <tr>
       <td><b>🏥 <a href="https://github.com/eslamhassan1322/medical-cost-prediction">Medical Cost Prediction</a></b></td>
