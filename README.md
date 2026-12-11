@@ -1,54 +1,146 @@
-<div align="center">
+<h1 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey, I'm <strong>Eslam Hassan</strong></h1>
 
-# Eslam Hassan
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050c1a,50:004e92,100:000000&height=220&section=header&text=AI%20Engineer%20%C2%B7%20ML%20Systems&fontSize=42&fontColor=ffffff&animation=twinkling" />
+</p>
 
-**AI Engineer** · I build machine-learning systems end to end and ship them<br>
-Cairo, Egypt<br>
-Open to data analysis, ML and AI internships, Cairo, Giza or remote
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Engineer-blue?style=for-the-badge&logo=scikit-learn" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-YOLOv8-green?style=for-the-badge&logo=opencv" />
+  <img src="https://img.shields.io/badge/Data%20Analysis-SQL%20%26%20Python-orange?style=for-the-badge&logo=pandas" />
+  <img src="https://img.shields.io/badge/Deployment-Streamlit%20%26%20Docker-red?style=for-the-badge&logo=streamlit" />
+</p>
 
-<a href="https://www.linkedin.com/in/eslam-hassan-b36a76375"><img src="https://img.shields.io/badge/LinkedIn-Eslam_Hassan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:e397125@gmail.com"><img src="https://img.shields.io/badge/Email-e397125@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<img src="https://img.shields.io/badge/Cairo-Egypt-24292f?style=flat-square" alt="Cairo, Egypt">
+---
 
-</div>
+<h2>💫 About Me:</h2>
 
-```yaml
-# ~/profile.yml
-role:     AI Engineer
-based:    Cairo, Egypt
-focus:    machine learning end to end - data, model, honest evaluation, then an app someone can use
-stack:    Python · scikit-learn · SQL · pandas · NumPy · Streamlit · Docker · Power BI · Tableau
-learning: deep learning, NLP, computer vision, LLMs and RAG, stage by stage in ai-learning-log
-```
+🎓 **AI Engineer** working on machine learning end to end, from raw data to an app someone can open and use. Final year, computer science with an AI specialisation, Cairo.  
+🧠 **Tabular modelling is where I am strongest:** regularised regression, tree ensembles, feature engineering and cross-validation, with the baseline kept in the report instead of hidden.  
+👁️ **Now moving into computer vision:** fine-tuning YOLOv8 on RDD2022 for road damage detection, and building the inspection platform around the model.  
+🛠️ **I ship what I train:** Streamlit apps, Docker images, saved model artefacts with their metadata, tests around the parts that break.  
+📊 **Reporting layer:** Power BI and Tableau dashboards that show the number and the caveat next to it.  
+🌱 **Learning in public:** one entry a day across the AI engineering stack in [ai-learning-log](https://github.com/eslamhassan1322/ai-learning-log), each one cited, rewritten in my own words, and ending in an exercise I solve myself.  
+💬 **Ask me about** feature engineering, why a simpler model beat the ensemble, or how I set up a test split I could trust.  
+<br>
+📫 Let's collaborate: **e397125@gmail.com**
 
-I take a problem from raw data to a working product: cleaning and feature engineering, model choice with honest evaluation, then an app someone can actually use. Every project below is a repo you can open and run.
+---
 
-## What I work with
+# 💻 Technologies and Tools:
 
-- **Modelling:** Python and scikit-learn — linear, polynomial and regularised regression (Ridge, Lasso, ElasticNet), Random Forest and Gradient Boosting, encoding with ColumnTransformer, cross-validation and honest train/test evaluation
-- **Data:** SQL, pandas, NumPy, feature engineering, exploratory analysis
-- **Shipping it:** Streamlit apps, Docker, pytest, joblib model persistence
-- **Dashboards:** Power BI, Tableau
+### 🧠 Machine Learning & Modelling
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,opencv,jupyter" />
+</p>
 
-## Selected projects
+### 📊 Data & Analysis
+<p align="left">
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
 
-| Project | What it does | Result |
-| --- | --- | --- |
-| **[medical-cost-prediction](https://github.com/eslamhassan1322/medical-cost-prediction)** | End-to-end regression on 1,338 insurance records: baseline, feature engineering, Ridge/Lasso, a Streamlit app that explains each prediction | Test R² **0.879**, MAE **$2,379** |
-| **[coldchain-risk-ai](https://github.com/eslamhassan1322/coldchain-risk-ai)** | Spoilage-risk score (0–100) for seafood shipments from storage, transit and handling data | Engineered thermal and logistics indices took a linear model past the ensemble baselines; shipped as a Streamlit dashboard |
-| **[Who-survives-the-shock](https://github.com/eslamhassan1322/Who-survives-the-shock)** | Resilience index for 100 countries (2000–2023) from World Bank and FAO indicators, led a 6-person team on the DEPI programme | One dataset analysed five ways: Excel, SQL warehouse, Python/ML, Power BI, Tableau |
-| **[Superstore-analysis](https://github.com/eslamhassan1322/Superstore-analysis)** | Retail sales analysis with an interactive Power BI dashboard | Profit and discount analysis by region, category and shipping mode |
+### 🚀 Shipping, Dashboards & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,streamlit,git,github" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+</p>
 
-## Learning log
+---
 
-[**ai-learning-log**](https://github.com/eslamhassan1322/ai-learning-log) — one entry a day across nine stages, from Python to deployment. Each entry cites the source, records what I understood in my own words, and ends with an exercise I solve myself.
+# 📊 GitHub Analytics:
 
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eslamhassan1322&theme=default" alt="GitHub profile summary">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eslamhassan1322&theme=default" alt="Repositories per language">
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=eslamhassan1322&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=eslamhassan1322&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
+</p>
 
-## Contact
+---
 
-- LinkedIn: [eslam-hassan-b36a76375](https://www.linkedin.com/in/eslam-hassan-b36a76375)
-- Email: e397125@gmail.com
+## 🧰 Highlighted AI & Engineering Projects
+
+<table>
+  <thead align="center">
+    <tr>
+      <td><b>🧰 Project Name</b></td>
+      <td><b>🎯 Domain</b></td>
+      <td><b>🛠️ Tech Stack</b></td>
+      <td><b>📈 Status</b></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>🛣️ <a href="https://github.com/eslamhassan1322/road-inspection-platform">Road Inspection Platform</a></b></td>
+      <td>Computer Vision / Detection</td>
+      <td><code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>Streamlit</code></td>
+      <td><img src="https://img.shields.io/badge/-Active-success?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b>🏥 <a href="https://github.com/eslamhassan1322/medical-cost-prediction">Medical Cost Prediction</a></b></td>
+      <td>Regression / Deployment</td>
+      <td><code>scikit-learn</code> <code>pandas</code> <code>Streamlit</code> <code>Docker</code></td>
+      <td><img src="https://img.shields.io/badge/-Completed-blue?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b>🧊 <a href="https://github.com/eslamhassan1322/coldchain-risk-ai">Cold Chain Risk AI</a></b></td>
+      <td>Feature Engineering / Risk Scoring</td>
+      <td><code>Python</code> <code>scikit-learn</code> <code>Streamlit</code></td>
+      <td><img src="https://img.shields.io/badge/-Completed-blue?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b>🌍 <a href="https://github.com/eslamhassan1322/Who-survives-the-shock">Who Survives the Shock</a></b></td>
+      <td>Resilience Index / BI</td>
+      <td><code>SQL</code> <code>Python</code> <code>Power BI</code> <code>Tableau</code></td>
+      <td><img src="https://img.shields.io/badge/-Completed-blue?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b>📈 <a href="https://github.com/eslamhassan1322/Superstore-analysis">Superstore Analysis</a></b></td>
+      <td>Retail Analytics / Dashboard</td>
+      <td><code>Python</code> <code>pandas</code> <code>Power BI</code></td>
+      <td><img src="https://img.shields.io/badge/-Completed-blue?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b>🧪 <a href="https://github.com/eslamhassan1322/Machine-Learning-From-Scratch">Machine Learning From Scratch</a></b></td>
+      <td>Fundamentals</td>
+      <td><code>NumPy</code> <code>Python</code></td>
+      <td><img src="https://img.shields.io/badge/-Completed-blue?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b>📓 <a href="https://github.com/eslamhassan1322/ai-learning-log">AI Learning Log</a></b></td>
+      <td>Study Notes / Practice</td>
+      <td><code>Python</code> <code>Markdown</code></td>
+      <td><img src="https://img.shields.io/badge/-Active-success?style=flat-square"/></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## 🔬 Core Focus Areas
+
+- 👁️ **Computer Vision:** object detection with YOLOv8, dataset curation with my own annotation tool, and evaluation on a held-out split before any number is quoted.
+- 📉 **Tabular Modelling:** regularised linear models, tree ensembles, cross-validation, and error analysis instead of leaderboard chasing.
+- 🧱 **Data Work:** SQL, pandas and NumPy, with feature pipelines that rerun to the same result.
+- 🚀 **Deployment:** Streamlit apps, Docker images, model artefacts saved with their metadata so a prediction can be explained.
+- 📊 **Reporting:** Power BI and Tableau dashboards built for someone who will not read the notebook.
+
+---
+
+## 🌐 Connect with me:
+<p align="left">
+  <a href="https://github.com/eslamhassan1322" target="_blank"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/eslam-hassan-b36a76375" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:e397125@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.kaggle.com/eslamhassan1322005" target="_blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+</p>
+
+---
+
+## ⚡️ Motto
+
+> **"A number I can't reproduce isn't a result. Build it, measure it, then say it."**
+
+<p align="right">⭐️ From <b>Eslam Hassan</b> · AI Engineer</p>
